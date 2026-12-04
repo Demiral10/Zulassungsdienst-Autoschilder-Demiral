@@ -107,9 +107,9 @@
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ummeldung in Essen (Halterwechsel und Umzug)" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Abmeldung / Außerbetriebsetzung in Essen" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Online-Abmeldung sofort – Fahrzeug online abmelden in Essen" },
-        "priceSpecification": { "@type": "PriceSpecification", "price": "20", "priceCurrency": "EUR", "valueAddedTaxIncluded": true } },
+        "priceSpecification": { "@type": "PriceSpecification", "price": "15", "priceCurrency": "EUR", "valueAddedTaxIncluded": true } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Express-Abmeldung / Online-Außerbetriebsetzung sofort über iKfz" },
-        "priceSpecification": { "@type": "PriceSpecification", "price": "20", "priceCurrency": "EUR", "valueAddedTaxIncluded": true } },
+        "priceSpecification": { "@type": "PriceSpecification", "price": "15", "priceCurrency": "EUR", "valueAddedTaxIncluded": true } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Express-Zulassung und Online-Zulassung in 15 Minuten" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Kurzzeitkennzeichen Essen (6 Tage)" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Zollkennzeichen Essen (30 Tage, inkl. Versicherung)" } },
@@ -352,11 +352,29 @@
     },
     {
       "@type": "Question",
+      "name": "Was kostet die Online-Abmeldung?",
+      "inLanguage": "de",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "15 € pauschal, inklusive der Gebühren der Zulassungsstelle und der Mehrwertsteuer. Fällig wird der Betrag erst, wenn die Außerbetriebsetzung tatsächlich durchgeht. Sie müssen dafür nicht herkommen – es genügen die Sicherheitscodes von Fahrzeugschein und Kennzeichen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was kostet eine Abmeldung, die online nicht möglich ist?",
+      "inLanguage": "de",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "30 € komplett, inklusive Amtsgebühr, unserer Dienstleistung und Mehrwertsteuer. Diesen Weg brauchen wir, wenn die Sicherheitscodes fehlen oder das Verfahren für Ihren Zulassungsbezirk nicht angeboten wird – wir gehen dann für Sie persönlich zur Zulassungsstelle."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Gelten diese Preise überall?",
       "inLanguage": "de",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nein. Die genannten Preise für Neuzulassung, Wunschkennzeichen und Ummeldung gelten für die Stadt Essen. Zulassungen in anderen Bezirken übernehmen wir ebenfalls – fragen Sie uns dafür bitte kurz, weil sich Amtsgebühren und Aufwand unterscheiden."
+        "text": "Nein. Die genannten Preise für Neuzulassung, Wunschkennzeichen, Ummeldung und Abmeldung gelten für die Stadt Essen. Zulassungen in anderen Bezirken übernehmen wir ebenfalls – fragen Sie uns dafür bitte kurz, weil sich Amtsgebühren und Aufwand unterscheiden."
       }
     },
     {
@@ -595,11 +613,29 @@
     },
     {
       "@type": "Question",
+      "name": "How much does online deregistration cost?",
+      "inLanguage": "en",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "€15 flat, including the registration office fee and VAT. You only pay once the deregistration has actually gone through. You do not need to come to us – the security codes from the registration document and the licence plates are enough."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does it cost if deregistration cannot be done online?",
+      "inLanguage": "en",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "€30 all-inclusive, covering the office fee, our service and VAT. We need this route if the security codes are missing or the online procedure is not offered for your registration district – we then go to the registration office in person for you."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Do these prices apply everywhere?",
       "inLanguage": "en",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The prices quoted for registration, personalised plates and change of owner apply to the city of Essen. We handle registrations in other districts too – please ask us, because official fees and the work involved differ."
+        "text": "No. The prices quoted for registration, personalised plates, change of owner and deregistration apply to the city of Essen. We handle registrations in other districts too – please ask us, because official fees and the work involved differ."
       }
     },
     {
@@ -1274,7 +1310,7 @@
         <div class="eyebrow">Online-Service</div>
         <h2 class="d">Fahrzeug online abmelden – sofort</h2>
         <p class="lead">Express-Abmeldung ohne Anfahrt: Sie schicken uns die Daten vom Fahrzeugschein und den Kennzeichen, wir erledigen die Online-Außerbetriebsetzung sofort über das iKfz-Portal.</p>
-        <div class="abm-price"><b>20,-&nbsp;€</b><span>pauschal – inkl. Gebühren der Zulassungsstelle und MwSt.</span></div>
+        <div class="abm-price"><b>15,-&nbsp;€</b><span>pauschal – inkl. Gebühren der Zulassungsstelle und MwSt.</span></div>
         <ul class="abm-facts">
           <li>Meist möglich für Fahrzeuge, die ab dem 01.01.2015 zugelassen wurden – vorher gibt es die nötigen Sicherheitscodes noch nicht.</li>
           <li>Nicht möglich für die Stadt Herne – alle übrigen Zulassungsbezirke gehen, auch Gelsenkirchen und der Kreis Bergisch Gladbach.</li>
@@ -1343,7 +1379,7 @@
           <a id="abMailBtn" href="#" class="btn btn-primary">Per E-Mail senden</a>
         </div>
 
-        <div class="abm-note">Die Anfrage wird in WhatsApp bzw. Ihrem E-Mail-Programm vorbereitet – <b>abschicken müssen Sie sie selbst.</b> Wir melden uns nach Prüfung mit der Bestätigung. Die 20,- € inklusive aller Gebühren und der MwSt. werden erst fällig, wenn die Abmeldung durchgeht.</div>
+        <div class="abm-note">Die Anfrage wird in WhatsApp bzw. Ihrem E-Mail-Programm vorbereitet – <b>abschicken müssen Sie sie selbst.</b> Wir melden uns nach Prüfung mit der Bestätigung. Die 15,- € inklusive aller Gebühren und der MwSt. werden erst fällig, wenn die Abmeldung durchgeht.</div>
       </div>
     </div>
   </section>
@@ -1419,7 +1455,7 @@
         <div class="service-card" id="online-abmeldung-karte">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/><path d="M8.6 9.9l2.3 2.3 4.5-4.5"/></svg>
           <h3>Online-Abmeldung <span class="chip">sofort</span></h3>
-          <p>Express-Abmeldung ohne Termin und ohne Anfahrt: Wir setzen Ihr Fahrzeug sofort über das iKfz-Portal außer Betrieb – pauschal <span style="white-space:nowrap">20,- €</span> inklusive der Gebühren der Zulassungsstelle und der MwSt.</p>
+          <p>Express-Abmeldung ohne Termin und ohne Anfahrt: Wir setzen Ihr Fahrzeug sofort über das iKfz-Portal außer Betrieb – pauschal <span style="white-space:nowrap">15,- €</span> inklusive der Gebühren der Zulassungsstelle und der MwSt.</p>
           <dl class="docs"><dt>Benötigte Angaben</dt><dd style="margin:0"><ul>
             <li>Fahrgestellnummer (FIN) – Feld E im Fahrzeugschein</li>
             <li>Sicherheitscode von der Rückseite der ZB1 (freirubbeln)</li>
@@ -1607,7 +1643,7 @@
           <summary>Gilt die Versicherung im Ausland?</summary>
           <div class="faq-a"><p>Ja, Sie sind auch im Ausland versichert.</p></div>
         </details>
-        <h3 class="faq-head">Zulassung, Ummeldung und Wunschkennzeichen</h3>
+        <h3 class="faq-head">Zulassung, Ummeldung und Abmeldung</h3>
         <details class="faq" id="faq-zulassung-1">
           <summary>Was kostet eine Neuzulassung?</summary>
           <div class="faq-a"><p>In Essen <strong>100 € komplett</strong>. Darin enthalten sind die Amtsgebühr der Zulassungsstelle, die Kennzeichenschilder, die Feinstaubplakette, unsere Dienstleistung und die Mehrwertsteuer – weitere Kosten entstehen Ihnen nicht. Mit Wunschkennzeichen sind es 110 €. Zur Einordnung: Der Schilderpreis im Konfigurator weiter oben gilt für Kennzeichen <em>ohne</em> Zulassung; bei der Neuzulassung sind die Schilder im Preis bereits enthalten.</p></div>
@@ -1621,8 +1657,16 @@
           <div class="faq-a"><p>Behält das Fahrzeug seine Kennzeichen, kostet der Halterwechsel in Essen <strong>70 € komplett</strong> – inklusive Amtsgebühr, unserer Dienstleistung und Mehrwertsteuer. Sollen neue Kennzeichen zugeteilt werden oder kommt das Fahrzeug aus einem anderen Zulassungsbezirk, nennen wir Ihnen den Preis gern vorab.</p></div>
         </details>
         <details class="faq" id="faq-zulassung-4">
+          <summary>Was kostet die Online-Abmeldung?</summary>
+          <div class="faq-a"><p><strong>15 € pauschal</strong>, inklusive der Gebühren der Zulassungsstelle und der Mehrwertsteuer. Fällig wird der Betrag erst, wenn die Außerbetriebsetzung tatsächlich durchgeht. Sie müssen dafür nicht herkommen – es genügen die Sicherheitscodes von Fahrzeugschein und Kennzeichen.</p></div>
+        </details>
+        <details class="faq" id="faq-zulassung-5">
+          <summary>Was kostet eine Abmeldung, die online nicht möglich ist?</summary>
+          <div class="faq-a"><p><strong>30 € komplett</strong>, inklusive Amtsgebühr, unserer Dienstleistung und Mehrwertsteuer. Diesen Weg brauchen wir, wenn die Sicherheitscodes fehlen oder das Verfahren für Ihren Zulassungsbezirk nicht angeboten wird – wir gehen dann für Sie persönlich zur Zulassungsstelle.</p></div>
+        </details>
+        <details class="faq" id="faq-zulassung-6">
           <summary>Gelten diese Preise überall?</summary>
-          <div class="faq-a"><p>Nein. Die genannten Preise für Neuzulassung, Wunschkennzeichen und Ummeldung gelten für die <strong>Stadt Essen</strong>. Zulassungen in anderen Bezirken übernehmen wir ebenfalls – fragen Sie uns dafür bitte kurz, weil sich Amtsgebühren und Aufwand unterscheiden.</p></div>
+          <div class="faq-a"><p>Nein. Die genannten Preise für Neuzulassung, Wunschkennzeichen, Ummeldung und Abmeldung gelten für die <strong>Stadt Essen</strong>. Zulassungen in anderen Bezirken übernehmen wir ebenfalls – fragen Sie uns dafür bitte kurz, weil sich Amtsgebühren und Aufwand unterscheiden.</p></div>
         </details>
         <h3 class="faq-head">Ablauf und Organisation</h3>
         <details class="faq" id="faq-allgemein-1">
@@ -1722,7 +1766,7 @@
           <summary>Does the insurance cover travel abroad?</summary>
           <div class="faq-a"><p>Yes, you are insured abroad as well.</p></div>
         </details>
-        <h3 class="faq-head">Registration and change of owner</h3>
+        <h3 class="faq-head">Registration, change of owner and deregistration</h3>
         <details class="faq" id="faq-en-zulassung-1">
           <summary>How much does registering a vehicle cost?</summary>
           <div class="faq-a"><p>In Essen <strong>€100 all-inclusive</strong>. That covers the registration office fee, the licence plates, the emissions sticker (Feinstaubplakette), our service and VAT – there are no further costs. With a personalised plate it is €110. For clarity: the plate prices in the configurator further up are for plates <em>without</em> registration; with a new registration the plates are already included.</p></div>
@@ -1736,8 +1780,16 @@
           <div class="faq-a"><p>If the vehicle keeps its plates, a change of owner costs <strong>€70 all-inclusive</strong> in Essen – registration office fee, our service and VAT included. If new plates have to be issued, or the vehicle comes from another registration district, just ask and we will quote the price in advance.</p></div>
         </details>
         <details class="faq" id="faq-en-zulassung-4">
+          <summary>How much does online deregistration cost?</summary>
+          <div class="faq-a"><p><strong>€15 flat</strong>, including the registration office fee and VAT. You only pay once the deregistration has actually gone through. You do not need to come to us – the security codes from the registration document and the licence plates are enough.</p></div>
+        </details>
+        <details class="faq" id="faq-en-zulassung-5">
+          <summary>What does it cost if deregistration cannot be done online?</summary>
+          <div class="faq-a"><p><strong>€30 all-inclusive</strong>, covering the office fee, our service and VAT. We need this route if the security codes are missing or the online procedure is not offered for your registration district – we then go to the registration office in person for you.</p></div>
+        </details>
+        <details class="faq" id="faq-en-zulassung-6">
           <summary>Do these prices apply everywhere?</summary>
-          <div class="faq-a"><p>No. The prices quoted for registration, personalised plates and change of owner apply to the <strong>city of Essen</strong>. We handle registrations in other districts too – please ask us, because official fees and the work involved differ.</p></div>
+          <div class="faq-a"><p>No. The prices quoted for registration, personalised plates, change of owner and deregistration apply to the <strong>city of Essen</strong>. We handle registrations in other districts too – please ask us, because official fees and the work involved differ.</p></div>
         </details>
         <h3 class="faq-head">Process and practicalities</h3>
         <details class="faq" id="faq-en-allgemein-1">
@@ -1881,7 +1933,7 @@
       <div class="seo-copy reveal">
         <p>Ob <strong>Anmeldung</strong> eines Neuwagens, <strong>Ummeldung</strong> nach Halterwechsel oder Umzug, <strong>Abmeldung</strong> eines Fahrzeugs oder ein <strong>Kurzzeitkennzeichen</strong> für die Überführung: Sie bringen die Unterlagen, wir erledigen den Rest. Für den Export ins Ausland stellen wir <strong>Zollkennzeichen</strong> aus – auch als <strong>Ausfuhrkennzeichen</strong> oder <strong>Exportkennzeichen</strong> bekannt – mit 30 Tagen Gültigkeit und passender Versicherung direkt vor Ort.</p>
         <p>Unser Ladenlokal liegt an der Bottroper Straße 104 in 45356 Essen, mit eigener Prägestation im Haus. Dadurch bekommen Sie Zulassung und Schilder in einem Termin, per Express-Zulassung oft in rund 15 Minuten. Zu uns kommen Kundinnen und Kunden aus ganz Essen sowie aus Oberhausen, Bottrop, Mülheim an der Ruhr, Gelsenkirchen und Duisburg.</p>
-        <p>Neu ist unsere <strong>Online-Abmeldung</strong>: Zum Abmelden müssen Sie nicht mehr herkommen. Sie schicken uns die Sicherheitscodes vom Fahrzeugschein und von beiden Kennzeichen, wir erledigen die <strong>Außerbetriebsetzung sofort</strong> über das iKfz-Portal – eine echte <strong>Express-Abmeldung</strong> für pauschal 20,- € – die Gebühren der Zulassungsstelle und die Mehrwertsteuer sind darin bereits enthalten. Möglich ist das in der Regel für Fahrzeuge ab Erstzulassung 01.01.2015, nur für die Stadt Herne nicht.</p>
+        <p>Neu ist unsere <strong>Online-Abmeldung</strong>: Zum Abmelden müssen Sie nicht mehr herkommen. Sie schicken uns die Sicherheitscodes vom Fahrzeugschein und von beiden Kennzeichen, wir erledigen die <strong>Außerbetriebsetzung sofort</strong> über das iKfz-Portal – eine echte <strong>Express-Abmeldung</strong> für pauschal 15,- € – die Gebühren der Zulassungsstelle und die Mehrwertsteuer sind darin bereits enthalten. Möglich ist das in der Regel für Fahrzeuge ab Erstzulassung 01.01.2015, nur für die Stadt Herne nicht.</p>
         <p class="seo-jump">Direkt zum passenden Anliegen:</p>
         <ul class="seo-tags">
           <li><a href="#neuzulassung">Anmeldung in Essen</a></li>
@@ -2728,7 +2780,7 @@
             + 'Code Siegel vorn: ' + abVorn.value.trim() + '\n'
             + 'Code Siegel hinten: ' + abHinten.value.trim() + '\n'
             + 'Erstzulassung: ' + (abEz.value || 'nicht angegeben') + '\n'
-            + 'Preis laut Website: 20,- € inkl. Gebühren der Zulassungsstelle und MwSt.\n\n'
+            + 'Preis laut Website: 15,- € inkl. Gebühren der Zulassungsstelle und MwSt.\n\n'
             + 'Name: ' + abName.value.trim() + '\n'
             + 'Telefon: ' + abTel.value.trim() + '\n'
             + 'E-Mail: ' + abMail.value.trim()
